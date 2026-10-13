@@ -21,6 +21,7 @@ body {
     font-family: 'Inter', sans-serif;
     background: var(--background);
     color: var(--text);
+    background-color:#1d62a1;
     font-size: 14px;
 }
 
@@ -32,7 +33,7 @@ button, input, select {
     min-height: 100vh;
 }
 
-.sidebar {
+/* .sidebar {
     position: fixed;
     inset: 0 auto 0 0;
     width: 245px;
@@ -42,7 +43,7 @@ button, input, select {
     display: flex;
     flex-direction: column;
     z-index: 5;
-}
+} */
 
 .brand {
     display: flex;
@@ -305,13 +306,13 @@ h1 {
 }
 
 .reset-btn:hover {
-    background: #f0f1f7;
+    background: #e8eaf3;
 }
 
 .submit-btn {
     border: none;
     background: var(--primary);
-    color: white;
+    color: rgb(173, 168, 168);
     display: flex;
     align-items: center;
     gap: 14px;
